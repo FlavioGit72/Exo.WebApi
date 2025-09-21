@@ -539,3 +539,15 @@ C:\Users\arthu\OneDrive\Área de Trabalho\API-PRATICA\ATIVIDADE-03\Exo.WebApi\ob
 C:\Users\arthu\OneDrive\Área de Trabalho\API-PRATICA\ATIVIDADE-03\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.pdb
 C:\Users\arthu\OneDrive\Área de Trabalho\API-PRATICA\ATIVIDADE-03\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.genruntimeconfig.cache
 C:\Users\arthu\OneDrive\Área de Trabalho\API-PRATICA\ATIVIDADE-03\Exo.WebApi\obj\Debug\net6.0\ref\Exo.WebApi.dll
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.csproj.AssemblyReference.cache
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.AssemblyInfoInputs.cache
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.AssemblyInfo.cs
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.csproj.CoreCompileInputs.cache
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.sourcelink.json
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.dll
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\refint\Exo.WebApi.dll
+C:\Users\flavio.souza\Desktop\2025\Full stack\API\Atividade 3\MATERIAL-PARA-O-ALUNO-FAZER-ATIVIDADE (1)\Exo.WebApi\obj\Debug\net6.0\Exo.WebApi.pdb
